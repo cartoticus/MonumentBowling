@@ -35,11 +35,10 @@
     <h1 style="font-size:2rem;">Team Schedule</h1>
     <span class="tag" id="updated" hidden></span>
   </div>
-  <p class="lead" style="margin-left:0;text-align:left;">Practices are Wednesdays and matches are Fridays, with a few exceptions. Dates and times can change during the season, so check back often.</p>
+  <p class="lead" style="margin-left:0;text-align:left;">Practices are on Wednesdays and matches are on Fridays. Dates and times can change during the season, so check back often.</p>
 
-  <div id="tentative" class="notice" style="margin-bottom:16px;" hidden>
-    <strong>Projected schedule.</strong> The official 2026-27 Berkshire County schedule hasn't been published yet. These dates and opponents are modeled on last season's schedule and <strong>will change</strong>. Match times are to be announced.
-  </div>
+  <p id="weekly" class="season-points" hidden></p>
+  <div id="notice" class="notice" style="margin-bottom:16px;" hidden></div>
 
   <p id="season-points" class="season-points" hidden></p>
 
@@ -54,7 +53,8 @@
 (function () {
   var data = window.MB_SCHEDULE || { events: [] };
   var events = (data.events || []).slice().sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
-  if (data.tentative) document.getElementById('tentative').hidden = false;
+  if (data.weekly) { var w = document.getElementById('weekly'); w.textContent = data.weekly; w.hidden = false; }
+  if (data.notice) { var nEl = document.getElementById('notice'); nEl.textContent = data.notice; nEl.hidden = false; }
   if (data.updated) {
     var u = document.getElementById('updated');
     u.textContent = 'Updated ' + data.updated;
