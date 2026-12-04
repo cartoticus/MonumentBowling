@@ -1,6 +1,6 @@
 // Monument Bowling — service worker
 // Bump CACHE_NAME whenever the site's own files change so clients pick up the update.
-const CACHE_NAME = "mb-cache-v18";
+const CACHE_NAME = "mb-cache-v19";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -10,12 +10,12 @@ const PRECACHE_URLS = [
   "./contact.html",
   "./assets/style.css?v=12",
   "./assets/share.js",
-  "./assets/schedule.js",
+  "./assets/schedule.js?v=20261204",
   "./assets/quote.js",
   "./assets/logo.png",
   "./assets/banner-1800.jpg",
   "./assets/banner-900.jpg",
-  "./assets/standings.js",
+  "./assets/standings.js?v=20261204",
   "./assets/standings-view.js",
   "./assets/quotes.json",
   "./assets/icons/icon-192.png",
@@ -44,7 +44,9 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== location.origin) return;
 
   event.respondWith(
-    fetch(req)
+    // cache: "no-cache" makes the browser check with the server every time (a quick 304 when
+    // nothing changed) instead of trusting GitHub Pages' 10-minute cache. Edits show up right away.
+    fetch(req, { cache: "no-cache" })
       .then((res) => {
         if (res.ok) {
           const copy = res.clone();
