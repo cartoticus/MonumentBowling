@@ -20,13 +20,13 @@
 // Each week: add  won: N, lost: N  to that match's row (and update standings.js too).
 
 window.MB_SCHEDULE = {
-  updated: "Nov 28, 2026",
+  updated: "Dec 4, 2026",
   weekly: "Practice every Wednesday, 5:30 PM at Cove Lanes.",
-  notice: "The first three matches are set. The rest of the match schedule is still to be determined and will be added here as soon as it's published.",
+  notice: "All matches start at 4:00 PM. The first three matches are set. The rest of the match schedule is still to be determined and will be added here as soon as it's published.",
   events: [
     { date: "2026-12-02", type: "practice", time: "5:30 PM", location: "Cove Lanes",     note: "First practice" },
-    { date: "2026-12-04", type: "match",    time: "4:30 PM", location: "Cove Lanes",     note: "Opponent TBD" },
-    { date: "2026-12-11", type: "match",    time: "4:30 PM", location: "K & M Bowling",  note: "Opponent TBD" },
-    { date: "2026-12-18", type: "match",    time: "4:30 PM", location: "Cove Lanes",     note: "Opponent TBD" }
+    { date: "2026-12-04", type: "match",    time: "4:00 PM", location: "Cove Lanes",     note: "Opponent TBD" },
+    { date: "2026-12-11", type: "match",    time: "4:00 PM", location: "K & M Bowling",  note: "Opponent TBD" },
+    { date: "2026-12-18", type: "match",    time: "4:00 PM", location: "Cove Lanes",     note: "Opponent TBD" }
   ]
 };
