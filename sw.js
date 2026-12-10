@@ -8,7 +8,7 @@ const PRECACHE_URLS = [
   "./standings.html",
   "./join.html",
   "./contact.html",
-  "./assets/style.css?v=12",
+  "./assets/style.css?v=13",
   "./assets/share.js",
   "./assets/schedule.js?v=20261210",
   "./assets/quote.js",
