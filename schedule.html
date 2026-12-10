@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Schedule — Monument Bowling</title>
 <meta name="description" content="Practice and match schedule for the Monument Mountain Regional High School bowling team.">
-<link rel="stylesheet" href="assets/style.css?v=13">
+<link rel="stylesheet" href="assets/style.css?v=15">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -75,6 +75,13 @@
     return '<span class="res res-' + tag + '">' + tag + '</span> ' + e.won + '\u2013' + e.lost;
   }
 
+  // League matches start at 4:00 PM with a 3:45 PM arrival; a row's own `arrive` wins.
+  function timeCell(e) {
+    var arrive = e.arrive || (e.type !== 'practice' && e.time === '4:00 PM' ? '3:45 PM' : '');
+    if (!arrive) return esc(e.time);
+    return '<span class="tline"><span class="tlbl">Arrive</span> ' + esc(arrive) + '</span><br><span class="tline"><span class="tlbl">Start</span> ' + esc(e.time) + '</span>';
+  }
+
   var played = events.filter(hasResult);
   if (played.length) {
     var tw = played.reduce(function (n, e) { return n + e.won; }, 0);
@@ -91,7 +98,7 @@
     var type = labels[e.type] ? e.type : 'event';
     return '<tr class="' + cls + '"><td>' + esc(pretty) + '</td>' +
       '<td><span class="kind ' + type + '">' + labels[type] + '</span></td>' +
-      '<td>' + esc(e.time) + '<br><span class="hint">' + esc(e.location) + '</span>' + (e.note ? '<span class="note-m">' + esc(e.note) + '</span>' : '') + '</td>' +
+      '<td>' + timeCell(e) + '<br><span class="hint">' + esc(e.location) + '</span>' + (e.note ? '<span class="note-m">' + esc(e.note) + '</span>' : '') + '</td>' +
       '<td class="pts">' + result(e) + '</td>' +
       '<td>' + esc(e.note) + '</td></tr>';
   }).join('');
