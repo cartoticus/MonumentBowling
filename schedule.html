@@ -48,7 +48,7 @@
 
 <footer class="site-footer">Monument Bowling · <a href="https://mmrhs.bhrsd.org/" target="_blank" rel="noopener">Monument Mountain Regional High School</a> · Berkshire County League</footer>
 
-<script src="assets/schedule.js?v=20261210"></script>
+<script src="assets/schedule.js?v=20261210b"></script>
 <script>
 (function () {
   var data = window.MB_SCHEDULE || { events: [] };
@@ -75,6 +75,13 @@
     return '<span class="res res-' + tag + '">' + tag + '</span> ' + e.won + '\u2013' + e.lost;
   }
 
+  var venues = data.venues || {};
+  function place(loc) {
+    var v = venues[loc] || {};
+    var name = v.url ? '<a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(loc) + '</a>' : esc(loc);
+    return '<span class="hint">' + name + (v.address && v.address !== loc ? '<br>' + esc(v.address) : '') + '</span>';
+  }
+
   // League matches start at 4:00 PM with a 3:45 PM arrival; a row's own `arrive` wins.
   function timeCell(e) {
     var arrive = e.arrive || (e.type !== 'practice' && e.time === '4:00 PM' ? '3:45 PM' : '');
@@ -98,7 +105,7 @@
     var type = labels[e.type] ? e.type : 'event';
     return '<tr class="' + cls + '"><td>' + esc(pretty) + '</td>' +
       '<td><span class="kind ' + type + '">' + labels[type] + '</span></td>' +
-      '<td>' + timeCell(e) + '<br><span class="hint">' + esc(e.location) + '</span>' + (e.note ? '<span class="note-m">' + esc(e.note) + '</span>' : '') + '</td>' +
+      '<td>' + timeCell(e) + '<br>' + place(e.location) + (e.note ? '<span class="note-m">' + esc(e.note) + '</span>' : '') + '</td>' +
       '<td class="pts">' + result(e) + '</td>' +
       '<td>' + esc(e.note) + '</td></tr>';
   }).join('');

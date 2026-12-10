@@ -11,6 +11,9 @@
 //   opponent: optional. Monument's opponent, e.g. "Lee" (used by the weekly email graphic)
 //   van:      optional. Time the van leaves the school for away matches, e.g. "3:00 PM"
 //   arrive:   optional. Arrival time; league matches default to 15 minutes before start
+//
+// venues: address (and website, if any) for each location name used above. The
+// Schedule page shows them under the location; a website turns the name into a link.
 //   won, lost: optional. Monument's league points won / lost in that match, as
 //             numbers, e.g. won: 2, lost: 1. Add these after each week's match and the
 //             page shows a W/L/T badge and the running season points total.
@@ -26,6 +29,12 @@ window.MB_SCHEDULE = {
   updated: "Dec 10, 2026",
   weekly: "Practice every Wednesday, 5:30 PM at Cove Lanes.",
   notice: "League matches start at 4:00 PM (arrive by 3:45 PM). Most are Fridays, but Jan 6, Jan 20 and Feb 3 are Wednesdays. For away matches, the van leaves the school at the time shown in the notes.",
+  venues: {
+    "Cove Lanes":        { address: "109 Stockbridge Rd, Great Barrington, MA 01230", url: "https://covelanes-ma.com/" },
+    "K & M Bowling":     { address: "555 Dalton Ave, Pittsfield, MA" },
+    "Greylock":          { address: "41 Roberts Dr, North Adams, MA" },
+    "Northampton Lanes": { address: "Northampton, MA" }
+  },
   events: [
     { date: "2026-12-02", type: "practice", time: "5:30 PM", location: "Cove Lanes",          note: "First practice" },
     { date: "2026-12-04", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs McCann", opponent: "McCann" },
@@ -33,13 +42,13 @@ window.MB_SCHEDULE = {
     { date: "2026-12-18", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs Taconic", opponent: "Taconic" },
     { date: "2027-01-06", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs PHS (Wednesday)", opponent: "PHS" },
     { date: "2027-01-08", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs Mt. Everett", opponent: "Mt. Everett" },
-    { date: "2027-01-15", type: "match",    time: "4:00 PM", location: "Greylock Lanes",      note: "vs McCann · Van leaves school 2:45 PM", opponent: "McCann", van: "2:45 PM" },
+    { date: "2027-01-15", type: "match",    time: "4:00 PM", location: "Greylock",            note: "vs McCann · Van leaves school 2:45 PM", opponent: "McCann", van: "2:45 PM" },
     { date: "2027-01-20", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs Lee (Wednesday)", opponent: "Lee" },
     { date: "2027-01-22", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs Mt. Everett", opponent: "Mt. Everett" },
     { date: "2027-01-29", type: "match",    time: "4:00 PM", location: "K & M Bowling",       note: "vs Taconic · Van leaves school 3:00 PM", opponent: "Taconic", van: "3:00 PM" },
     { date: "2027-02-03", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs PHS (Wednesday)", opponent: "PHS" },
     { date: "2027-02-05", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "Position Week" },
-    { date: "2027-02-12", type: "event",    time: "4:00 PM", location: "Greylock Lanes",      note: "County Championship · Van leaves school 2:45 PM", van: "2:45 PM" },
+    { date: "2027-02-12", type: "event",    time: "4:00 PM", location: "Greylock",            note: "County Championship · Van leaves school 2:45 PM", van: "2:45 PM" },
     { date: "2027-02-27", type: "event",    time: "1:00 PM", location: "Northampton Lanes",   note: "State Championship: Teams · Arrival time TBD", arrive: "TBD" },
     { date: "2027-02-28", type: "event",    time: "9:30 AM", location: "Northampton Lanes",   note: "State Championship: Individuals · Arrival time TBD", arrive: "TBD" }
   ]

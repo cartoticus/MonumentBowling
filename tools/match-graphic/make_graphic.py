@@ -24,9 +24,9 @@ def long_date(d): return d.strftime("%A, %B ") + str(d.day)
 def short_date(d): return d.strftime("%a, %b ") + str(d.day)
 def e(s): return html.escape(str(s))
 
+VENUES = {}
 def city(loc):
-    return {"Cove Lanes": "Great Barrington, MA", "K & M Bowling": "Pittsfield, MA",
-            "Greylock Lanes": "North Adams, MA", "Northampton Lanes": "Northampton, MA"}.get(loc, "")
+    return VENUES.get(loc, {}).get("address", "")
 
 def label(ev):
     note = ev.get("note", "")
@@ -123,7 +123,9 @@ def main():
     ap.add_argument("--date", default=dt.date.today().isoformat(), help="run date (default today)")
     ap.add_argument("--out", default=".", help="output folder")
     a = ap.parse_args()
-    name, doc = build(pdate(a.date), load_schedule()["events"])
+    data = load_schedule()
+    VENUES.update(data.get("venues", {}))
+    name, doc = build(pdate(a.date), data["events"])
     os.makedirs(a.out, exist_ok=True)
     out = os.path.join(a.out, name); render(doc, out); print(out)
 
