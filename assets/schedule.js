@@ -31,7 +31,7 @@ window.MB_SCHEDULE = {
   notice: "League matches start at 4:00 PM (arrive by 3:45 PM). Most are Fridays, but Jan 6, Jan 20 and Feb 3 are Wednesdays. For away matches, the van leaves the school at the time shown in the notes.",
   venues: {
     "Cove Lanes":        { address: "109 Stockbridge Rd, Great Barrington, MA 01230", url: "https://covelanes-ma.com/" },
-    "K & M Bowling":     { address: "555 Dalton Ave, Pittsfield, MA" },
+    "K & M Bowling":     { address: "555 Dalton Ave, Pittsfield, MA 01201", url: "https://kmbowling.com/" },
     "Greylock":          { address: "41 Roberts Dr, North Adams, MA" },
     "Northampton Lanes": { address: "Northampton, MA" }
   },
