@@ -107,7 +107,12 @@ table.schedule tr.next td { background: var(--red-tint); font-weight: 600; }
   .kind.practice { background: #1E2B3B; color: #9DC0E8; }
   .kind.event { background: #1F3223; color: #8FD3A0; }
 }
+.note-m { display: none; }
+.tline { white-space: nowrap; }
+.tlbl { display: inline-block; min-width: 3.4em; font-size: .8rem; color: var(--ink-soft); }
 @media (max-width: 560px) {
+  .tlbl { min-width: 0; margin-right: 2px; }
+  .note-m { display: block; margin-top: 4px; font-size: .85rem; }
   table.schedule:not(.standings):not(.results) th:nth-child(5), table.schedule:not(.standings):not(.results) td:nth-child(5) { display: none; }
   table.standings .opt { display: none; }
 }
