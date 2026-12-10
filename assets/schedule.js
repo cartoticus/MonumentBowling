@@ -40,7 +40,7 @@ window.MB_SCHEDULE = {
     { date: "2027-02-03", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs PHS (Wednesday)", opponent: "PHS" },
     { date: "2027-02-05", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "Position Week" },
     { date: "2027-02-12", type: "event",    time: "4:00 PM", location: "Greylock Lanes",      note: "County Championship · Van leaves school 2:45 PM", van: "2:45 PM" },
-    { date: "2027-02-27", type: "event",    time: "1:00 PM", location: "Northampton Lanes",   note: "State Championship: Teams" },
-    { date: "2027-02-28", type: "event",    time: "9:30 AM", location: "Northampton Lanes",   note: "State Championship: Individuals" }
+    { date: "2027-02-27", type: "event",    time: "1:00 PM", location: "Northampton Lanes",   note: "State Championship: Teams · Arrival time TBD", arrive: "TBD" },
+    { date: "2027-02-28", type: "event",    time: "9:30 AM", location: "Northampton Lanes",   note: "State Championship: Individuals · Arrival time TBD", arrive: "TBD" }
   ]
 };

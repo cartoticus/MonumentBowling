@@ -36,10 +36,12 @@ def label(ev):
 
 def subtitle(ev):
     if ev.get("opponent"): return "vs " + ev["opponent"]
-    note = ev.get("note", "").split(" · ")[0]
+    note = ev.get("note", "").split(" · ")[0].replace("State Championship: ", "")
     return note or "Berkshire County League"
 
 def time_cell(t):
+    if " " not in t:
+        return f'<div class="t">{e(t)}</div>'
     h, ap = t.rsplit(" ", 1)
     return f'<div class="t">{e(h)}<span>{e(ap)}</span></div>'
 
@@ -49,7 +51,7 @@ def rows_for(ev):
         rows.append((ev["van"], "Van leaves school", "Departure from Monument"))
     arrive = ev.get("arrive") or (DEFAULT_ARRIVE if ev.get("time") == DEFAULT_START else None)
     if arrive:
-        rows.append((arrive, "Arrive at the lanes", "Check in and get ready"))
+        rows.append((arrive, "Arrive at the lanes", "Arrival time to be announced" if arrive == "TBD" else "Check in and get ready"))
     start_lbl = "Match starts" if ev["type"] == "match" else "Starts"
     rows.append((ev["time"], start_lbl, "Good luck, Monument!"))
     return rows
