@@ -33,7 +33,7 @@ window.MB_SCHEDULE = {
     "Cove Lanes":        { address: "109 Stockbridge Rd, Great Barrington, MA 01230", url: "https://covelanes-ma.com/" },
     "K & M Bowling":     { address: "555 Dalton Ave, Pittsfield, MA 01201", url: "https://kmbowling.com/" },
     "Greylock Bowl":     { address: "41 Roberts Dr, North Adams, MA", url: "https://www.facebook.com/GreylockBowlGolf/" },
-    "Northampton Lanes": { address: "Northampton, MA" }
+    "Spare Time Northampton": { address: "525 Pleasant St, Northampton, MA 01060", url: "https://www.sparetimeentertainment.com/northampton/" }
   },
   events: [
     { date: "2026-12-02", type: "practice", time: "5:30 PM", location: "Cove Lanes",          note: "First practice" },
@@ -49,7 +49,7 @@ window.MB_SCHEDULE = {
     { date: "2027-02-03", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs PHS (Wednesday)", opponent: "PHS" },
     { date: "2027-02-05", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "Position Week" },
     { date: "2027-02-12", type: "event",    time: "4:00 PM", location: "Greylock Bowl",       note: "County Championship · Van leaves school 2:45 PM", van: "2:45 PM" },
-    { date: "2027-02-27", type: "event",    time: "1:00 PM", location: "Northampton Lanes",   note: "State Championship: Teams · Arrival time TBD", arrive: "TBD" },
-    { date: "2027-02-28", type: "event",    time: "9:30 AM", location: "Northampton Lanes",   note: "State Championship: Individuals · Arrival time TBD", arrive: "TBD" }
+    { date: "2027-02-27", type: "event",    time: "1:00 PM", location: "Spare Time Northampton", note: "State Championship: Teams", arrive: "TBD" },
+    { date: "2027-02-28", type: "event",    time: "9:30 AM", location: "Spare Time Northampton", note: "State Championship: Individuals", arrive: "TBD" }
   ]
 };
