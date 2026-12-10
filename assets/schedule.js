@@ -37,7 +37,7 @@ window.MB_SCHEDULE = {
   },
   events: [
     { date: "2026-12-02", type: "practice", time: "5:30 PM", location: "Cove Lanes",          note: "First practice" },
-    { date: "2026-12-04", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs McCann", opponent: "McCann" },
+    { date: "2026-12-04", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs McCann", opponent: "McCann", won: 0, lost: 3 },
     { date: "2026-12-11", type: "match",    time: "4:00 PM", location: "K & M Bowling",       note: "vs Lee · Van leaves school 3:00 PM", opponent: "Lee", van: "3:00 PM" },
     { date: "2026-12-18", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs Taconic", opponent: "Taconic" },
     { date: "2027-01-06", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs PHS (Wednesday)", opponent: "PHS" },

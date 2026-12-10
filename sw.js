@@ -1,6 +1,6 @@
 // Monument Bowling — service worker
 // Bump CACHE_NAME whenever the site's own files change so clients pick up the update.
-const CACHE_NAME = "mb-cache-v22";
+const CACHE_NAME = "mb-cache-v23";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -10,12 +10,12 @@ const PRECACHE_URLS = [
   "./contact.html",
   "./assets/style.css?v=15",
   "./assets/share.js",
-  "./assets/schedule.js?v=20261210b",
+  "./assets/schedule.js?v=20261210c",
   "./assets/quote.js",
   "./assets/logo.png",
   "./assets/banner-1800.jpg",
   "./assets/banner-900.jpg",
-  "./assets/standings.js?v=20261204",
+  "./assets/standings.js?v=20261210",
   "./assets/standings-view.js",
   "./assets/quotes.json",
   "./assets/icons/icon-192.png",

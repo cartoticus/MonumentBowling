@@ -11,27 +11,28 @@
 // Column meanings (same as the league standings sheet):
 //   won / lost = league points won / lost     pins = total scratch pins
 //   avg = team average per game                highGame = team high game
+//   (The sheet shows a high game of 0 for some teams early on; enter 0 and the site shows "—".)
 
 window.MB_STANDINGS = {
-  season: "2025–26 (final)",
+  season: "2026–27",
   league: "Berkshire County League — HS Varsity",
-  week: 11,
+  week: 1,
   totalWeeks: 11,
-  asOf: "Feb 6, 2026",
-  notice: "These are last season's final standings, shown as a preview. 2026–27 standings will be posted here each week once the season starts.",
+  asOf: "Dec 4, 2026",
+  notice: "",
   teams: [
-    { name: "Lee",         won: 28, lost: 5,  pins: 18632, avg: 854, highGame: 943 },
-    { name: "Taconic",     won: 22, lost: 11, pins: 17391, avg: 805, highGame: 927 },
-    { name: "McCann Tech", won: 21, lost: 12, pins: 16657, avg: 757, highGame: 856 },
-    { name: "Monument Mt", won: 18, lost: 15, pins: 16454, avg: 747, highGame: 964, us: true },
-    { name: "Pittsfield",  won: 7,  lost: 26, pins: 12741, avg: 624, highGame: 682 },
-    { name: "Mt. Everett", won: 3,  lost: 30, pins: 9630,  avg: 580, highGame: 580 }
+    { name: "Lee",         won: 3, lost: 0, pins: 1705, avg: 852, highGame: 867 },
+    { name: "McCann Tech", won: 3, lost: 0, pins: 1369, avg: 684, highGame: 729 },
+    { name: "Taconic",     won: 3, lost: 0, pins: 1249, avg: 780, highGame: 0 },
+    { name: "Pittsfield",  won: 0, lost: 3, pins: 1335, avg: 667, highGame: 695 },
+    { name: "Monument Mt", won: 0, lost: 3, pins: 803,  avg: 669, highGame: 0, us: true },
+    { name: "Mt. Everett", won: 0, lost: 3, pins: 663,  avg: 552, highGame: 0 }
   ],
   // Latest week's team results: total pins and league points won by each team.
-  resultsLabel: "Week 11",
+  resultsLabel: "Week 1",
   results: [
-    { a: "Lee",         aTotal: 1644, aPts: 2, b: "Taconic",     bTotal: 1664, bPts: 1 },
-    { a: "McCann Tech", aTotal: 1403, aPts: 0, b: "Monument Mt", bTotal: 1563, bPts: 3 },
-    { a: "Pittsfield",  aTotal: 1171, aPts: 3, b: "Mt. Everett", bTotal: 603,  bPts: 0 }
+    { a: "Lee",         aTotal: 1705, aPts: 3, b: "Pittsfield",  bTotal: 1335, bPts: 0 },
+    { a: "McCann Tech", aTotal: 1369, aPts: 3, b: "Monument Mt", bTotal: 803,  bPts: 0 },
+    { a: "Taconic",     aTotal: 1249, aPts: 3, b: "Mt. Everett", bTotal: 663,  bPts: 0 }
   ]
 };
