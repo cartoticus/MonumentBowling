@@ -33,7 +33,7 @@ Edit **only** `assets/standings.js` (team data only — no bowler names or score
 
 1. Update `week` and `asOf`, then each team's `won`, `lost`, `pins`, `avg` and `highGame` from the league's standings sheet. Win % and the ranking are calculated for you.
 2. Replace the `results` rows with last week's team matchups.
-3. Set `notice` to `""` (it currently says these are last season's numbers).
+3. Use `notice` for a short note above the table, or leave it `""` to hide it.
 4. Commit and push.
 
 Or send the new weekly standings PDF to Claude and ask for the update.

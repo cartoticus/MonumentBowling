@@ -33,7 +33,7 @@
       "</th></tr></thead><tbody>";
     teams.forEach(function (t, i) {
       html += '<tr class="' + (t.us ? "next" : "") + '"><td>' + (i + 1) + "</td><td>" + esc(t.name) + "</td><td>" + t.won + "</td><td>" + t.lost + "</td><td>" + t.pct.toFixed(1) + "</td>";
-      if (!compact) html += '<td class="opt">' + num(t.pins) + "</td><td>" + t.avg + '</td><td class="opt">' + t.highGame + "</td>";
+      if (!compact) html += '<td class="opt">' + num(t.pins) + "</td><td>" + t.avg + '</td><td class="opt">' + (t.highGame || "—") + "</td>";
       html += "</tr>";
     });
     html += "</tbody></table>";
