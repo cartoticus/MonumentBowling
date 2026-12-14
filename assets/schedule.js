@@ -26,7 +26,7 @@
 // Each week: add  won: N, lost: N  to that match's row (and update standings.js too).
 
 window.MB_SCHEDULE = {
-  updated: "Dec 10, 2026",
+  updated: "Dec 14, 2026",
   weekly: "Practice every Wednesday, 5:30 PM at Cove Lanes.",
   notice: "League matches start at 4:00 PM (arrive by 3:45 PM). Most are Fridays, but Jan 6, Jan 20 and Feb 3 are Wednesdays. For away matches, the van leaves the school at the time shown in the notes.",
   venues: {
@@ -38,7 +38,7 @@ window.MB_SCHEDULE = {
   events: [
     { date: "2026-12-02", type: "practice", time: "5:30 PM", location: "Cove Lanes",          note: "First practice" },
     { date: "2026-12-04", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs McCann", opponent: "McCann", won: 0, lost: 3 },
-    { date: "2026-12-11", type: "match",    time: "4:00 PM", location: "K & M Bowling",       note: "vs Lee · Van leaves school 3:00 PM", opponent: "Lee", van: "3:00 PM" },
+    { date: "2026-12-11", type: "match",    time: "4:00 PM", location: "K & M Bowling",       note: "vs Lee · Van leaves school 3:00 PM", opponent: "Lee", van: "3:00 PM", won: 0, lost: 3 },
     { date: "2026-12-18", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs Taconic", opponent: "Taconic" },
     { date: "2027-01-06", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs PHS (Wednesday)", opponent: "PHS" },
     { date: "2027-01-08", type: "match",    time: "4:00 PM", location: "Cove Lanes",          note: "vs Mt. Everett", opponent: "Mt. Everett" },
