@@ -16,23 +16,23 @@
 window.MB_STANDINGS = {
   season: "2026–27",
   league: "Berkshire County League — HS Varsity",
-  week: 2,
+  week: 3,
   totalWeeks: 10,
-  asOf: "Dec 11, 2026",
+  asOf: "Dec 18, 2026",
   notice: "",
   teams: [
-    { name: "Lee",         won: 6, lost: 0, pins: 3282, avg: 820, highGame: 867 },
-    { name: "Taconic",     won: 6, lost: 0, pins: 2647, avg: 735, highGame: 729 },
-    { name: "McCann Tech", won: 3, lost: 3, pins: 2690, avg: 707, highGame: 729 },
-    { name: "Pittsfield",  won: 3, lost: 3, pins: 2537, avg: 634, highGame: 695 },
-    { name: "Monument Mt", won: 0, lost: 6, pins: 1935, avg: 604, highGame: 601, us: true },
-    { name: "Mt. Everett", won: 0, lost: 6, pins: 1537, avg: 480, highGame: 459 }
+    { name: "Lee",         won: 9, lost: 0, pins: 5053, avg: 842, highGame: 887 },
+    { name: "Taconic",     won: 8, lost: 1, pins: 4231, avg: 755, highGame: 841 },
+    { name: "McCann Tech", won: 6, lost: 3, pins: 4271, avg: 736, highGame: 795 },
+    { name: "Pittsfield",  won: 3, lost: 6, pins: 3712, avg: 618, highGame: 695 },
+    { name: "Monument Mt", won: 1, lost: 8, pins: 3151, avg: 605, highGame: 613, us: true },
+    { name: "Mt. Everett", won: 0, lost: 9, pins: 1537, avg: 480, highGame: 459 }
   ],
   // Latest week's team results: total pins and league points won by each team.
-  resultsLabel: "Week 2",
+  resultsLabel: "Week 3",
   results: [
-    { a: "Monument Mt", aTotal: 1132, aPts: 0, b: "Lee",         bTotal: 1577, bPts: 3 },
-    { a: "McCann Tech", aTotal: 1321, aPts: 0, b: "Taconic",     bTotal: 1398, bPts: 3 },
-    { a: "Pittsfield",  aTotal: 1202, aPts: 3, b: "Mt. Everett", bTotal: 874,  bPts: 0 }
+    { a: "Lee",         aTotal: 1771, aPts: 3, b: "Mt. Everett", bTotal: 0,    bPts: 0 },
+    { a: "Taconic",     aTotal: 1584, aPts: 2, b: "Monument Mt", bTotal: 1216, bPts: 1 },
+    { a: "McCann Tech", aTotal: 1581, aPts: 3, b: "Pittsfield",  bTotal: 1175, bPts: 0 }
   ]
 };
